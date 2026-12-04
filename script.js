@@ -1,4 +1,4 @@
-// Faro Software · site behavior
+// MerkalyGo · comportamiento de la web (menú, animaciones)
 (function () {
   var reduceMotion =
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;

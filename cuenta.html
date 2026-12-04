@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d7a4b">
+  <title>Mi cuenta · MerkalyGo</title>
+  <link rel="icon" href="cuenta/icon.png">
+  <link rel="stylesheet" href="cuenta/cuenta.css">
+</head>
+<body class="mg-hide">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
+    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="cuenta.html" class="btn btn-sm">Mi cuenta</a></nav>
+  </div>
+</header>
+<main class="wrap acct">
+  <div class="acct-head">
+    <div><div class="label">Mi cuenta</div><h1 id="a-email"></h1></div>
+    <button id="a-out" class="btn btn-ghost btn-sm" type="button">Salir</button>
+  </div>
+  <p id="a-loading">Cargando tu cuenta…</p>
+  <p id="a-msg" role="status" hidden></p>
+  <div id="a-body"></div>
+</main>
+<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
+<script type="module" src="cuenta/js/cuenta.js"></script>
+</body>
+</html>

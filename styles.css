@@ -1260,3 +1260,11 @@ html.js-motion .reveal--visible {
     rgba(20, 28, 80, 0.62) 76%,
     #080c1a 100%);
 }
+
+/* Descarga del programa (index.html#descargar) */
+.download-card { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; margin-top: 24px; }
+.download-card__text { display: flex; flex-direction: column; gap: 6px; }
+@media (max-width: 640px) {
+  .download-card { flex-direction: column; align-items: stretch; }
+  .download-card .button { width: 100%; text-align: center; }
+}

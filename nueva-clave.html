@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d7a4b">
+  <title>Nueva contraseña · MerkalyGo</title>
+  <link rel="icon" href="cuenta/icon.png">
+  <link rel="stylesheet" href="cuenta/cuenta.css">
+</head>
+<body class="mg-hide">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
+    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="entrar.html">Entrar</a><a href="registro.html" class="btn btn-sm">Probalo gratis</a></nav>
+  </div>
+</header>
+<main class="form-page">
+  <div class="card form-card">
+    <img class="form-logo" src="cuenta/logo.svg" alt="MerkalyGo">
+    <h1 id="n-wait">Un momento…</h1>
+    <div id="n-bad" hidden>
+      <h1>El enlace no sirve</h1>
+      <p class="lead">Venció o ya se usó. Pedí uno nuevo.</p>
+      <p class="alt"><a href="recuperar.html">Pedir otro enlace</a></p>
+    </div>
+    <form id="n-form" novalidate hidden>
+      <h1>Elegí una contraseña nueva</h1>
+      <label for="n-pw">Contraseña nueva</label>
+      <input id="n-pw" type="password" autocomplete="new-password" maxlength="72" required>
+      <label class="check"><input id="n-show" type="checkbox"> Mostrar contraseña</label>
+      <label for="n-pw2">Repetila</label>
+      <input id="n-pw2" type="password" autocomplete="new-password" maxlength="72" required>
+      <p id="n-msg" role="alert" hidden></p>
+      <button id="n-btn" class="btn" type="submit">Guardar</button>
+    </form>
+    <div id="n-done" hidden>
+      <h1>Listo</h1>
+      <p class="lead">Cambiaste la contraseña.</p>
+      <p class="alt"><a class="btn" href="cuenta.html">Ir a mi cuenta</a></p>
+    </div>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
+<script type="module" src="cuenta/js/nueva-clave.js"></script>
+</body>
+</html>

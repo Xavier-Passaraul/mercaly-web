@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d7a4b">
+  <title>Entrar · MerkalyGo</title>
+  <link rel="icon" href="cuenta/icon.png">
+  <link rel="stylesheet" href="cuenta/cuenta.css">
+</head>
+<body class="mg-hide">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
+    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="entrar.html">Entrar</a><a href="registro.html" class="btn btn-sm">Probalo gratis</a></nav>
+  </div>
+</header>
+<main class="form-page">
+  <div class="card form-card">
+    <img class="form-logo" src="cuenta/logo.svg" alt="MerkalyGo">
+    <form id="s-form" novalidate>
+      <h1>Entrar a mi cuenta</h1>
+      <label for="s-email">Correo</label>
+      <input id="s-email" type="email" autocomplete="username" maxlength="254" required>
+      <label for="s-pw">Contraseña</label>
+      <input id="s-pw" type="password" autocomplete="current-password" maxlength="72" required>
+      <label class="check"><input id="s-show" type="checkbox"> Mostrar contraseña</label>
+      <p id="s-msg" role="alert" hidden></p>
+      <button id="s-btn" class="btn" type="submit">Entrar</button>
+    </form>
+    <p class="alt"><a href="recuperar.html">Me olvidé la contraseña</a></p>
+    <p class="alt">¿No tenés cuenta? <a href="registro.html">Creala gratis</a></p>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
+<script type="module" src="cuenta/js/entrar.js"></script>
+</body>
+</html>

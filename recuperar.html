@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2d7a4b">
+  <title>Recuperar contraseña · MerkalyGo</title>
+  <link rel="icon" href="cuenta/icon.png">
+  <link rel="stylesheet" href="cuenta/cuenta.css">
+</head>
+<body class="mg-hide">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
+    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="entrar.html">Entrar</a><a href="registro.html" class="btn btn-sm">Probalo gratis</a></nav>
+  </div>
+</header>
+<main class="form-page">
+  <div class="card form-card">
+    <img class="form-logo" src="cuenta/logo.svg" alt="MerkalyGo">
+    <form id="c-form" novalidate>
+      <h1>Recuperar contraseña</h1>
+      <p class="lead">Te mandamos un enlace a tu correo.</p>
+      <label for="c-email">Correo</label>
+      <input id="c-email" type="email" autocomplete="email" maxlength="254" required>
+      <p id="c-msg" role="alert" hidden></p>
+      <button id="c-btn" class="btn" type="submit">Enviar enlace</button>
+    </form>
+    <div id="c-sent" hidden>
+      <h1>Revisá tu correo</h1>
+      <p class="lead">Si hay una cuenta con ese correo, te mandamos un enlace para elegir otra contraseña. Vence en una hora.</p>
+    </div>
+    <p class="alt"><a href="entrar.html">Volver a entrar</a></p>
+  </div>
+</main>
+<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
+<script type="module" src="cuenta/js/recuperar.js"></script>
+</body>
+</html>

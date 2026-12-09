@@ -1,5 +1,15 @@
 // MerkalyGo · comportamiento de la web (menú, animaciones)
 (function () {
+  // Si Supabase vuelve a la URL base, conserva el fragmento de autenticación
+  // y abre la página correspondiente en vez de perder el token.
+  var params = new URLSearchParams(location.hash.replace(/^#/, ""));
+  var authType = params.get("type");
+  if (location.hash && (authType === "recovery" || authType === "signup")) {
+    var destination = authType === "recovery" ? "nueva-clave.html" : "cuenta.html";
+    location.replace(destination + location.hash);
+    return;
+  }
+
   var reduceMotion =
     window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

@@ -1,4 +1,4 @@
-# robots.txt · https://xavier-passaraul.github.io/mercaly-web
+# robots.txt · https://merkalygo.com.ar/robots.txt
 # Todo el sitio es público: los buscadores y los asistentes de IA pueden
 # rastrearlo y citarlo. No hay secciones privadas que proteger.
 
@@ -33,4 +33,4 @@ User-agent: Meta-ExternalAgent
 User-agent: Amazonbot
 Allow: /
 
-Sitemap: https://xavier-passaraul.github.io/mercaly-web/sitemap.xml
+Sitemap: https://merkalygo.com.ar/sitemap.xml

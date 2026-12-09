@@ -14,14 +14,15 @@ Qué hace el programa:
 
 ## Páginas principales
 
-- [Inicio](https://xavier-passaraul.github.io/mercaly-web/): qué es MerkalyGo y para quién es.
-- [Módulos](https://xavier-passaraul.github.io/mercaly-web/servicios.html): detalle de cada parte del programa.
-- [Precios](https://xavier-passaraul.github.io/mercaly-web/precios.html): planes.
-- [Garantías y preguntas frecuentes](https://xavier-passaraul.github.io/mercaly-web/garantias.html)
-- [Nosotros](https://xavier-passaraul.github.io/mercaly-web/nosotros.html)
-- [Contacto](https://xavier-passaraul.github.io/mercaly-web/contacto.html)
+- [Inicio](https://merkalygo.com.ar/): qué es MerkalyGo y para quién es.
+- [Módulos](https://merkalygo.com.ar/servicios.html): detalle de cada parte del programa.
+- [PostFood](https://merkalygo.com.ar/postfood.html): caja y tickets numerados para puestos de comida, ferias y eventos. Funciona sin internet.
+- [Precios](https://merkalygo.com.ar/precios.html): planes.
+- [Garantías y preguntas frecuentes](https://merkalygo.com.ar/garantias.html)
+- [Nosotros](https://merkalygo.com.ar/nosotros.html)
+- [Contacto](https://merkalygo.com.ar/contacto.html)
 
 ## Optional
 
-- [Mapa del sitio](https://xavier-passaraul.github.io/mercaly-web/sitemap.xml)
-- [Política de rastreo](https://xavier-passaraul.github.io/mercaly-web/robots.txt)
+- [Mapa del sitio](https://merkalygo.com.ar/sitemap.xml)
+- [Política de rastreo](https://merkalygo.com.ar/robots.txt)

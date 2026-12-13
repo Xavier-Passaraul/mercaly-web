@@ -1,6 +1,6 @@
 # MerkalyGo
 
-> MerkalyGo es un punto de venta para almacenes y kioscos de Argentina, hecho por Desarrollo Real. Se instala en una computadora con Windows y sigue vendiendo sin internet.
+> MerkalyGo es un punto de venta para almacenes y kioscos de Argentina, hecho por FaroPixel. Se instala en una computadora con Windows y sigue vendiendo sin internet.
 
 Qué hace el programa:
 
@@ -8,7 +8,7 @@ Qué hace el programa:
 - Cierre de caja a ciegas: el cajero cuenta el efectivo antes de ver cuánto debería haber.
 - Stock, precios en masa, compras a proveedores y catálogo de productos argentinos.
 - Fiado: clientes con límite, cobro de deuda y lista negra.
-- Factura electrónica de ARCA (Factura C y nota de crédito), opcional.
+- Factura electrónica de ARCA (facturas A, B y C, y nota de crédito), opcional.
 - Varias cajas en el mismo local y copia en la nube.
 - Prueba gratis de 15 días desde la web o desde el programa.
 

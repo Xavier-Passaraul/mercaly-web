@@ -339,7 +339,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIn
  else if(s.matches('.hoy')){go(s.querySelector('.hoy-t'),0,20,0);[].forEach.call(s.querySelectorAll('.hoy-i'),function(c,i){go(c,0,26,150+i*120)})}
  else if(s.matches('.ben')){go(s.querySelector('.ben-h'),0,20,0);[].forEach.call(s.querySelectorAll('.bc'),function(c,i){go(c,0,40,120+i*130,700)})}
  else if(s.matches('.zz')){[].forEach.call(s.querySelectorAll('.zz-t>*'),function(c,i){go(c,0,22,i*90)});[].forEach.call(s.querySelectorAll('.mli'),function(l,i){go(l,-16,0,300+i*120,500)});go(s.querySelector('.zz-v'),60,0,150,900)}
- else if(s.matches('.nec')){go(s.querySelector('.nec-a'),0,30,0);go(s.querySelector('.nec-b'),0,30,150)}
+ else if(s.matches('.nec')){go(s.querySelector('.nec-a'),0,30,0);[].forEach.call(s.querySelectorAll('.mli'),function(l,i){go(l,-16,0,300+i*120,500)});go(s.querySelector('.nec-b'),0,30,150)}
  else if(s.matches('.cta')){[].forEach.call(s.querySelectorAll('.cta-in>*'),function(c,i){go(c,0,24,i*120)})}
 })},{threshold:.15});
 pre('.como,.hoy,.ben,.zz,.nec,.cta',function(s){io.observe(s)});

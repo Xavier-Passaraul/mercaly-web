@@ -1,0 +1,1 @@
+(function(){var fs=document.querySelectorAll("form.js-contact");Array.prototype.forEach.call(fs,function(f){f.addEventListener("submit",function(e){e.preventDefault();var n=f.querySelector(".js-note");if(n)n.textContent="Gracias. Este formulario es de demostración y todavía no envía el mensaje. Escribinos por WhatsApp al +54 9 3534 21-8870.";f.reset();});});})();

@@ -1,33 +1,25 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
-  <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#2d7a4b">
-  <title>Mi cuenta · MerkalyGo</title>
-  <link rel="icon" href="cuenta/icon.png">
-  <link rel="stylesheet" href="cuenta/cuenta.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0A7A3D">
+<title>Mi cuenta · MerkalyGo</title>
+<link rel="icon" href="cuenta/icon.png">
+<link rel="stylesheet" href="cuenta/panel.css">
 </head>
 <body class="mg-hide">
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
-    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="cuenta.html" class="btn btn-sm">Mi cuenta</a></nav>
-  </div>
-</header>
-<main class="wrap acct">
-  <div class="acct-head">
-    <div><div class="label">Mi cuenta</div><h1 id="a-email"></h1></div>
-    <button id="a-out" class="btn btn-ghost btn-sm" type="button">Salir</button>
-  </div>
-  <p id="a-loading">Cargando tu cuenta…</p>
-  <p id="a-msg" role="status" hidden></p>
-  <div id="a-body"></div>
+<header class="tp"><a href="index.html" aria-label="MerkalyGo"><svg class="mkl" width="88" height="44" viewBox="10 55 180 90" role="img" aria-label="MerkalyGo"><defs><linearGradient id="mkac" x1="20" y1="0" x2="130" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3C7A56"/><stop offset=".55" stop-color="#5E9A55"/><stop offset="1" stop-color="#B9DA6A"/></linearGradient><linearGradient id="goac" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5F23A"/><stop offset=".45" stop-color="#6FAE4E"/><stop offset="1" stop-color="#2C6446"/></linearGradient></defs><g fill="none" stroke="url(#mkac)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 132V67l32 41 32-41v65"/><path d="M93 67v65M127 66l-31 40M103 99l28 34"/></g><circle cx="157" cy="98" r="27" fill="url(#goac)"/><g fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M150 90.5A8.8 8.8 0 1 0 153.4 104V98h-5.6"/><circle cx="165" cy="100.5" r="5.6"/></g></svg></a></header>
+<main class="ac">
+<div class="hd"><div><div class="label">Mi cuenta</div><h1 id="a-email"></h1></div><button id="a-out" class="btn btn-ghost btn-sm" type="button">Salir</button></div>
+<p id="a-loading">Cargando tu cuenta…</p>
+<p id="a-msg" role="status" hidden></p>
+<div id="a-body"></div>
 </main>
-<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
 <script type="module" src="cuenta/js/cuenta.js"></script>
+<script src="cuenta/js/panel-ui.js" defer></script>
 </body>
 </html>

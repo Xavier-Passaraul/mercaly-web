@@ -1,222 +1,348 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PostFood | Comandas y cobro para puestos de comida</title>
+<meta name="description" content="PostFood: pedido, cobro y ticket en 4 toques para puestos de comida. Celular Android, ticketera y sin internet.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://merkalygo.com.ar/postfood.html">
+<meta name="theme-color" content="#0A7A3D">
+<link rel="icon" href="favicon-postfood.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-postfood.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MerkalyGo"><meta property="og:locale" content="es_AR">
+<meta property="og:title" content="PostFood | MerkalyGo"><meta property="og:description" content="PostFood: pedido, cobro y ticket en 4 toques para puestos de comida. Celular Android, ticketera y sin internet."><meta property="og:url" content="https://merkalygo.com.ar/postfood.html">
+<meta property="og:image" content="https://merkalygo.com.ar/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+.hs{border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.hs-bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#EEF4E8;color:#43604F;font-size:12px}
+.hs-bar i{width:9px;height:9px;border-radius:50%;background:#C5D6CA}.hs-bar b{font-weight:600;margin-left:4px;position:relative;display:inline-block;min-width:150px;height:18px}
+.hs-l{position:absolute;left:0;top:0;white-space:nowrap;color:#0A7A3D;opacity:0;animation:hsf 20s infinite}
+.hs-body{position:relative;aspect-ratio:16/10;background:#F4F8EC}
+.hs-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:0;animation:hsf 20s infinite}
+@keyframes hsf{0%{opacity:0}4%,24%{opacity:1}29%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hs-i:first-child,.hs-l:first-child{opacity:1}}
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-style:normal;font-display:swap;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:100 900;font-style:normal;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2')}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#F4F8EC;font-family:Inter,system-ui,sans-serif;color:#0D2418}
+.skip{position:absolute;left:-999px;top:8px;background:#0D2418;color:#FFFFFF;padding:12px 16px;border-radius:10px;z-index:100}.skip:focus{left:8px}
+img{max-width:100%}
+@media (min-width:821px){.v-m{display:none}}@media (max-width:820px){.v-d{display:none}}
+.mnav{position:relative}.mnav summary{list-style:none;cursor:pointer;min-height:44px;min-width:64px;display:flex;align-items:center;justify-content:center;padding:0 14px;border-radius:12px;font-weight:600;font-size:15px;border:2px solid currentColor}
+.mnav summary::-webkit-details-marker{display:none}.mnav summary:focus-visible{outline:3px solid #C5F23A;outline-offset:3px}
+.mnav nav{position:absolute;right:0;top:54px;background:#FFFFFF;color:#0D2418;border-radius:16px;box-shadow:0 16px 40px rgba(13,36,24,.25);padding:8px;display:flex;flex-direction:column;min-width:230px;z-index:60}
+.mnav nav a{padding:12px 14px;border-radius:10px;font-weight:500;font-size:17px;min-height:44px;display:flex;align-items:center}.mnav nav a:hover{background:#E9F6DF}
+.mnav nav .mnav-cta{background:#0A7A3D;color:#FFFFFF;justify-content:center;font-weight:600;margin-top:6px}
+@media (max-width:400px){[data-mb]{display:none!important}}
+.sf{background:#0D2418;color:#D4DED6;font-size:15px}.sf-in{max-width:1200px;margin:0 auto;padding:36px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.sf a{display:block;color:#F6F8F2;padding:6px 0;min-height:20px}.sf a:hover{color:#C5F23A}.sf-brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:#FFFFFF}.sf-t{font-weight:600;color:#C5F23A;margin-bottom:4px}
+.sf-legal{max-width:1200px;margin:0 auto;padding:0 24px 28px;font-size:14px}
+@media (min-width:821px){
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #0A7A3D;outline-offset:3px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-70px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(70px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-40px)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}.d4{animation-delay:.5s}
+.panA{animation:inL .9s cubic-bezier(.2,.7,.2,1) .2s both,floaty 7s ease-in-out 1.2s infinite}
+.panB{animation:inR .9s cubic-bezier(.2,.7,.2,1) .35s both,floaty 8s ease-in-out 1.6s infinite reverse}
+.blob{animation:drift 18s ease-in-out infinite;will-change:transform}
+.btn{transition:transform .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(10,122,61,.28)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.kb{animation:kb 22s ease-in-out infinite alternate}
+.seam{animation:pulse 3.2s ease-in-out infinite}
+.hp{transition:clip-path .7s cubic-bezier(.16,1,.3,1)}
+.hsplit:hover .pa:hover{clip-path:polygon(0 0,66% 0,46% 100%,0 100%)!important}
+.hsplit:hover .pb:hover{clip-path:polygon(54% 0,100% 0,100% 100%,34% 100%)!important}
+.chip{animation:floaty 6s ease-in-out infinite}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}}@media (max-width:820px){
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #0A7A3D;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(50px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
+.panA{animation:inL .9s cubic-bezier(.2,.7,.2,1) .2s both,floaty 7s ease-in-out 1.2s infinite}
+.panB{animation:inR .9s cubic-bezier(.2,.7,.2,1) .35s both,floaty 8s ease-in-out 1.6s infinite reverse}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.kb{animation:kb 22s ease-in-out infinite alternate}
+.seam{animation:pulse 3.2s ease-in-out infinite}
+.chip{animation:floaty 6s ease-in-out infinite}
+@supports (animation-timeline:view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}}</style>
+<style>
+.bh{position:relative;overflow:hidden;color:#FFFFFF;background:radial-gradient(60% 85% at 82% 28%,#74C898 0%,rgba(116,200,152,0) 62%),linear-gradient(120deg,#17482B 0%,#2D7A4B 42%,#4AA574 100%)}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-style:normal;font-display:swap;src:url(fonts/dm-sans-latin-wght-normal.woff2) format('woff2')}
+.bh-wrap{max-width:1360px;margin:0 auto;padding:8px 32px 120px;display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:36px;align-items:center;position:relative;z-index:5}
+.bh-txt{display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.bh-k{display:flex;align-items:center;gap:12px;font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#0A7A3D}
+.bh-k span{white-space:nowrap}.bh-k i{width:42px;height:1px;background:#0A7A3D;flex:none}
+.bh-h{margin:0;font:800 78px/.92 'Bricolage Grotesque',sans-serif;letter-spacing:-3px;color:#0D2418}
+.bh-h em{font-style:normal;color:#0A7A3D;background:linear-gradient(transparent 78%,#C5F23A 78%,#C5F23A 94%,transparent 94%);padding-right:6px}
+.bh-p{margin:0;font-size:19px;max-width:440px;color:#33463B}
+.bh-bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.bt{font-family:'DM Sans',Inter,sans-serif;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:6px;justify-content:flex-end;min-height:128px;position:relative}
+.bt-vid{grid-column:1/-1;background:#0D2418;padding:8px;gap:10px;justify-content:flex-start;box-shadow:0 30px 60px -20px rgba(13,36,24,.45)}
+.bt-cap{display:flex;justify-content:space-between;color:#C5F23A;font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px 0}
+.bt-cap span+span{color:#9DB5A4}
+.bh-vid{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#0A3A22}
+.bt-dark{grid-column:span 2;background:#0D2418;color:#fff}.bt-dark .bt-n{color:#C5F23A}.bt-dark .bt-t{color:#CFE2D3}.bt-white{grid-column:span 2;background:#F7FAF0;color:#0D2418}.bt-line{grid-column:span 2;border:1.5px solid rgba(255,255,255,.65);color:#fff}.bt-line .bt-t{color:#DCEBDF}
+.bt-n{font:600 62px/.9 'DM Sans',sans-serif;letter-spacing:-2px}
+.bt-h{font:600 21px/1.1 'DM Sans',sans-serif;letter-spacing:-.3px}.bt-t{font-size:13.5px;line-height:1.4;color:#33463B}
+.hs-t{position:absolute;right:22px;bottom:22px;z-index:5;display:flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(13,36,24,.72);color:#fff;font:600 12px Inter,sans-serif;cursor:pointer}
+.hs-t:hover{background:rgba(13,36,24,.92)}.hs-t:focus-visible{outline:2px solid #C5F23A;outline-offset:2px}.hs-ic{font-size:9px;letter-spacing:-1px;color:#C5F23A}
+.bh-cut{position:absolute;left:0;right:0;bottom:-1px;height:96px;z-index:3;pointer-events:none}
+.bh-cut i,.bh-cut b{position:absolute;left:0;right:0;bottom:0}
+.bh-cut i{height:96px;background:#C5F23A;clip-path:polygon(0 100%,100% 0,100% 100%)}
+.bh-cut b{height:88px;background:#0D2418;clip-path:polygon(0 100%,100% 0,100% 100%)}
+.bh-m .bh-wrap{grid-template-columns:1fr;padding:12px 20px 80px;gap:28px}
+.bh-m .bh-h{font-size:50px;letter-spacing:-1.6px;line-height:.95}
+.bh-m .bh-p{font-size:17px}
+.bh-m .bh-bento{grid-template-columns:1fr 1fr;gap:10px}
+.bh-m .bt-vid{grid-column:1/-1}.bh-m .bt-dark,.bh-m .bt-white{grid-column:span 1}.bh-m .bt-line{grid-column:1/-1;min-height:96px}
+.bh-m .bh-vid{aspect-ratio:9/12.5;object-fit:cover;background:#0D2418}
+.bh-m .bh-cut{height:56px}.bh-m .bh-cut i{height:56px}.bh-m .bh-cut b{height:50px}
+.hl{color:#C5F23A}
+.bh-h .hl:last-child{background:linear-gradient(transparent 80%,rgba(197,242,58,.35) 80%,rgba(197,242,58,.35) 94%,transparent 94%)}
+.lgm{position:relative;display:flex;align-items:center;gap:12px}
+.lgm-logo{font:800 26px 'Bricolage Grotesque',sans-serif;letter-spacing:-.5px;display:flex;align-items:center;gap:10px;min-height:44px;color:#fff}
+.lgm-sq{width:14px;height:14px;border-radius:4px;background:#C5F23A}
+.lgm-t{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 13px;font:600 13px Inter,sans-serif;cursor:pointer}
+.lgm-t:hover,.lgm-t[aria-expanded="true"]{background:rgba(255,255,255,.26)}.lgm-t:focus-visible{outline:2px solid #C5F23A;outline-offset:2px}
+.lgm-t svg{transition:none}.lgm-t[aria-expanded="true"] svg{transform:rotate(180deg)}
+.lgm-dot{width:7px;height:7px;border-radius:50%;background:#C5F23A}
+.lgm-p{position:absolute;left:0;top:calc(100% + 8px);width:310px;background:#0D2418;border-radius:20px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;z-index:40}
+.lgm-p[hidden]{display:none}
+.lgm-p a{color:#fff;font:700 18px 'Bricolage Grotesque',sans-serif;padding:10px 14px;border-radius:12px;display:flex;flex-direction:column;gap:2px}
+.lgm-p a small{font:400 13px Inter,sans-serif;color:#9DB5A4}.lgm-p a:hover,.lgm-p a:focus-visible{background:rgba(197,242,58,.12);color:#C5F23A;outline:0}
+.hd-in{background:#fff;color:#0D2418;padding:13px 30px;border-radius:12px;font-weight:700;font-size:17px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.hd-free{border:1.5px solid rgba(255,255,255,.55);color:#fff;padding:11px 18px;border-radius:12px;font-weight:500;font-size:15px}
+.pin{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;white-space:nowrap;font:600 14.5px 'DM Sans',Inter,sans-serif;padding:10px 16px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.pin i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.8;flex:none}.pin b{font-weight:700;font-size:1.25em}.pin u{text-decoration:none;opacity:.7;font-weight:500}
+.pin1{background:#C5F23A;color:#0D2418;left:-26px;top:92px}.pin2{background:#fff;color:#0D2418;right:-18px;top:44px}.pin3{background:#0D2418;color:#fff;border:1.5px solid rgba(255,255,255,.4);left:44px;bottom:-18px}
+.bh-m .pin{font-size:12.5px;padding:8px 12px}.bh-m .pin1{left:-8px;top:78px}.bh-m .pin2{right:-6px;top:40px}.bh-m .pin3{right:auto;left:14px;bottom:-16px}
+.bh-m .hd-in{padding:12px 20px}
+@media (max-width:400px){.bh-m header{padding:12px 14px!important}.bh-m header>a{font-size:19px!important;gap:6px!important}.bh-m header>div a{padding:10px 14px!important}}
+</style>
 
-  <!-- SEO -->
-  <title>PostFood: caja y tickets para puestos de comida | MerkalyGo</title>
-  <meta name="description" content="PostFood, de MerkalyGo: tomá el pedido, cobrá y entregá el ticket numerado en 4 toques. Para puestos de comida en eventos, ferias y food trucks. Funciona sin internet.">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://merkalygo.com.ar/postfood.html">
-  <link rel="alternate" hreflang="es-AR" href="https://merkalygo.com.ar/postfood.html">
-  <link rel="alternate" hreflang="x-default" href="https://merkalygo.com.ar/postfood.html">
 
-  <!-- Icons -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html .hs-i,html .hs-l{animation-name:hsf!important;animation-duration:20s!important;animation-iteration-count:infinite!important;animation-timing-function:ease-in-out!important}
+html .hs-i:nth-child(1),html .hs-l:nth-child(1){animation-delay:0s!important}
+html .hs-i:nth-child(2),html .hs-l:nth-child(2){animation-delay:5s!important}
+html .hs-i:nth-child(3),html .hs-l:nth-child(3){animation-delay:10s!important}
+html .hs-i:nth-child(4),html .hs-l:nth-child(4){animation-delay:15s!important}
+html.hs-off .hs-i,html.hs-off .hs-l{animation-name:none!important}
+html.hs-off .hs-i:first-child,html.hs-off .hs-l:first-child{opacity:1}
+html.hs-off .chip,html.hs-off .kb,html.hs-off .rise{animation:none!important}
+.hs-t{position:absolute;right:10px;bottom:10px;z-index:5;display:flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(13,36,24,.72);color:#fff;font:600 12px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(4px)}
+.hs-t:hover{background:rgba(13,36,24,.92)}.hs-t:focus-visible{outline:2px solid #C5F23A;outline-offset:2px}
+.hs-ic{font-size:9px;letter-spacing:-1px;color:#C5F23A}
+</style>
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MerkalyGo">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:title" content="PostFood: caja y tickets para puestos de comida | MerkalyGo">
-  <meta property="og:description" content="Pedido, cobro y ticket numerado en 4 toques. Funciona sin internet, con ticketera USB o Bluetooth.">
-  <meta property="og:url" content="https://merkalygo.com.ar/postfood.html">
-  <meta property="og:image" content="https://merkalygo.com.ar/og-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://merkalygo.com.ar/og-image.png">
-
-  <!-- Fonts and styles -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    .pf-steps { counter-reset: pf; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-    .pf-steps li { counter-increment: pf; display: flex; gap: 14px; align-items: flex-start; }
-    .pf-steps li::before { content: counter(pf); flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--mint); color: var(--midnight); }
-    .pf-download { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
-    .pf-download .button[aria-disabled="true"] { opacity: .55; pointer-events: none; }
-    .pf-version { font-size: .92rem; }
-    /* El logo está pensado sobre blanco: se le da su propio fondo para que se lea también en modo oscuro. */
-    .pf-logo { width: min(100%, 420px); height: auto; margin-bottom: 8px; background: #fff; border-radius: 16px; padding: 12px 18px; box-sizing: border-box; }
-    .pf-icon { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 10px 24px rgba(0,0,0,.25); margin-bottom: 12px; }
-  </style>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F4F8EC;color:#0D2418;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.lgm-pf{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 12px -4px rgba(0,0,0,.4)}.lgm-pf img{width:28px;height:28px;display:block}
+.kk{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#0A5A2D;margin-bottom:12px}
+.kk-r{color:#B5361B}
+.h2{margin:0 0 14px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:48px;line-height:1.05;letter-spacing:-1.5px}
+.sub{margin:0 0 26px;font-size:19px;color:#33463B;max-width:480px}
+/* hero */
+.pfh{position:relative;overflow:hidden;color:#fff;background:linear-gradient(150deg,#0F9449 0%,#0A5A30 42%,#06180F 100%)}
+.pfh-g{position:absolute;right:-6%;top:-18%;width:680px;height:680px;border-radius:50%;background:radial-gradient(circle,rgba(255,178,30,.34),rgba(255,178,30,0) 66%);pointer-events:none}
+.cut{position:absolute;left:-20%;width:140%;pointer-events:none;transform:rotate(-9deg)}
+.cut1{top:26%;height:130px;background:linear-gradient(90deg,rgba(197,242,58,0),rgba(197,242,58,.2) 40%,rgba(197,242,58,.42) 65%,rgba(197,242,58,0))}
+.cut2{top:70%;height:60px;background:linear-gradient(90deg,rgba(2,18,10,0),rgba(2,18,10,.55) 40%,rgba(2,18,10,0))}
+.cut3{top:80%;height:6px;background:linear-gradient(90deg,rgba(255,178,30,0),#FFB21E 50%,rgba(255,178,30,0));box-shadow:0 0 30px 4px rgba(255,178,30,.5)}
+.pfh-hd{position:relative;z-index:30;max-width:1360px;margin:0 auto;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;box-sizing:border-box}
+.pfh-in{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:30px 32px 190px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:30px;align-items:center}
+.pfh-b{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:6px 16px 6px 6px;border-radius:999px;font-weight:600;font-size:15px;margin-bottom:22px}
+.pfh-ic{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center}.pfh-ic img{width:26px;height:26px;display:block}
+.pfh-h1{margin:0 0 20px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:74px;line-height:.98;letter-spacing:-3px;text-shadow:0 10px 50px rgba(0,0,0,.35)}
+.pfh-h1 .hl{color:#FFB21E;text-shadow:0 0 50px rgba(255,178,30,.45);white-space:nowrap}
+.pfh-p{margin:0 0 28px;font-size:21px;color:#EAF6EC;max-width:520px}
+.pfh-c{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+.pfh-k{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.pfh-k li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-weight:600;font-size:15px}
+.pfh-v{position:relative;height:640px}
+.pfh-v .ph{position:absolute;width:240px}
+.p-c{left:50%;top:0;transform:translateX(-50%);z-index:3}
+.p-l{left:3%;top:90px;transform:rotate(-9deg);z-index:2}
+.p-r{right:-4%;top:90px;transform:rotate(9deg);z-index:2}
+.pfh-fade{position:absolute;left:0;right:0;bottom:-1px;height:200px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(244,248,236,0),rgba(244,248,236,.4) 40%,rgba(244,248,236,.85) 75%,#F4F8EC)}
+.ph{border-radius:40px;background:#0A0E0C;padding:9px;box-shadow:0 40px 60px -26px rgba(0,0,0,.7),0 0 0 1.5px #2a332e inset}
+.ph-s{border-radius:32px;overflow:hidden;position:relative;aspect-ratio:520/1125;background:#14181a}
+.ph-s img{display:block;width:100%;height:100%;object-fit:cover}
+.cb{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:18px;border-radius:14px;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,color .2s ease}
+.cb1{background:#C5F23A;color:#0D2418;padding:17px 28px;box-shadow:0 16px 30px -10px rgba(197,242,58,.6),0 3px 0 #98BE1C}
+.cb1:hover{background:#D6FF4A;transform:translateY(-3px)}
+.cb2{border:2px solid rgba(246,248,242,.7);color:#F6F8F2;padding:15px 26px}
+.cb2:hover{background:#F6F8F2;color:#0D2418;transform:translateY(-3px)}
+.cb:focus-visible,.st-b:focus-visible{outline:3px solid #C5F23A;outline-offset:3px}
+/* como */
+.como{padding:40px 32px 90px}
+.como-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:56px;align-items:center}
+.sts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.st-b{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:18px;align-items:center;width:100%;padding:16px 20px;border-radius:18px;border:1.5px solid #CFDACF;background:#fff;transition:transform .2s ease,border-color .25s ease,background-color .25s ease,box-shadow .25s ease}
+.st-b:hover{transform:translateX(6px);border-color:#0A7A3D}
+.st.on .st-b{background:#0D2418;border-color:#0D2418;color:#fff;box-shadow:0 20px 34px -20px rgba(13,36,24,.8)}
+.st-n{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font:800 22px 'Bricolage Grotesque',sans-serif;background:#E3F2DA;color:#0A5A2D}
+.st.on .st-n{background:#C5F23A;color:#0D2418}
+.st-t{display:flex;flex-direction:column}.st-t b{font-size:20px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800}.st-t span{font-size:16px;color:#4a5d51}.st.on .st-t span{color:#cfe3d5}
+.como-v{position:relative;display:flex;justify-content:center}
+.como-glow{position:absolute;inset:6% 8%;border-radius:50%;background:radial-gradient(circle,rgba(255,178,30,.4),rgba(255,178,30,0) 68%)}
+.ph-big{position:relative;z-index:1;width:min(310px,80%)}
+.sw{position:absolute;inset:0;opacity:0;transition:opacity .5s ease}.sw.show{opacity:1}
+.sw0{position:relative}
+/* hoy */
+.hoy{padding:30px 32px}
+.hoy-in{max-width:1200px;margin:0 auto;background:#fff;border:1px solid #CFDACF;border-radius:28px;padding:48px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.hoy-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hoy-i{display:flex;gap:12px;align-items:flex-start;background:#FFF5F2;border:1px solid #F5D3C9;border-radius:16px;padding:18px;font-size:17px;color:#3a2a25}
+.hoy-i .x{flex:none}
+/* beneficios */
+.ben{padding:80px 32px}
+.ben-in{max-width:1200px;margin:0 auto}
+.ben-h{margin-bottom:34px}.ben-h .h2{max-width:640px}
+.bg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.bc{background:#fff;border:1px solid #CFDACF;border-radius:24px;padding:30px;position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.bc:hover{transform:translateY(-5px);border-color:#0A7A3D;box-shadow:0 24px 40px -26px rgba(10,122,61,.6)}
+.bc h3{margin:0 0 8px;font-family:'Bricolage Grotesque',sans-serif;font-size:28px;letter-spacing:-.6px;line-height:1.1}.bc p{margin:0;color:#33463B}
+.bc-a{grid-column:span 4;background:linear-gradient(150deg,#0F9449,#06180F);color:#fff;border:none;display:flex;flex-direction:column;justify-content:flex-end;min-height:360px}
+.bc-a p{color:#D4E8D8}.bc-big{font:800 96px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-4px;color:#FFB21E;margin-bottom:auto;text-shadow:0 0 40px rgba(255,178,30,.4)}
+.bc-b{grid-column:span 8;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;min-height:360px;padding-bottom:0;background:#EAF6E0}
+.bc-b .bc-im{align-self:end;margin-bottom:-110px}.bc-b .ph{width:220px}
+.bc-c{grid-column:span 5;background:#FFB21E;border:none}.bc-c p{color:#3b2a00}
+.bc-ic{width:56px;height:56px;border-radius:16px;background:#fff;display:grid;place-items:center;margin-bottom:22px}
+.bc-d{grid-column:span 7;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:20px;align-items:center;background:#0D2418;color:#fff;border:none}
+.bc-d p{color:#D4E8D8}.tk{width:100%;max-width:220px;height:auto;border-radius:6px;transform:rotate(4deg);box-shadow:0 24px 40px -16px rgba(0,0,0,.6);justify-self:center}
+/* zz */
+.zz{padding:50px 32px}
+.zz-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.mls{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.mli{display:flex;gap:12px;align-items:flex-start;font-size:17px;color:#1F3328}.mli .k{flex:none;margin-top:2px}
+.duo{position:relative;height:560px;display:flex;justify-content:center}
+.duo .ph{position:absolute;width:240px}.d1{left:8%;top:0;transform:rotate(-5deg)}.d2{right:8%;top:50px;transform:rotate(5deg)}
+/* necesitas */
+.nec{padding:70px 32px 30px}
+.nec-in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.nec-a,.nec-b{background:#fff;border:1px solid #CFDACF;border-radius:24px;padding:36px}
+.nec-a .h2{font-size:40px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tags span{background:#0D2418;color:#C5F23A;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+.ins{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:16px}
+.ins li{display:flex;gap:14px;align-items:flex-start}.ins b{flex:none;width:34px;height:34px;border-radius:50%;background:#0D2418;color:#C5F23A;display:grid;place-items:center;font-family:'Bricolage Grotesque',sans-serif}
+.ins em{font-style:normal;font-weight:700;color:#B26A00}
+.nofac{max-width:1200px;margin:22px auto 0;color:#4a5d51;font-size:16px;text-align:center}
+/* cta */
+.cta{position:relative;max-width:1136px;margin:60px auto 40px;background:linear-gradient(150deg,#0F9449,#06180F);color:#F6F8F2;border-radius:28px;overflow:hidden}
+.cta-g{position:absolute;right:-60px;top:-60px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,178,30,.42),rgba(255,178,30,0) 68%)}
+.cta-in{position:relative;padding:64px 48px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.cta h2{margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:52px;letter-spacing:-1.5px;line-height:1.05}
+.cta p{margin:0;font-size:20px;color:#D4DED6;max-width:520px}.cta-b{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.otro{text-align:center;padding:0 20px 70px;font-size:18px}.otro a{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#0A5A2D;border-bottom:2px solid #C5F23A}
+@media(max-width:980px){
+.pfh-hd .lgm-logo{font-size:21px;gap:8px}.pfh-hd .lgm{gap:8px}.lgm-pf{width:32px;height:32px}.lgm-pf img{width:24px;height:24px}
+.pfh-hd{padding:14px 16px;gap:8px}.hd-free{display:none}.pfh-hd .hd-in{padding:10px 16px!important;font-size:15px!important;min-height:44px}.pfh-hd .lgm{min-width:0}
+.pfh-in{grid-template-columns:minmax(0,1fr);padding:20px 20px 90px;gap:10px;text-align:center}
+.pfh-h1{font-size:54px;letter-spacing:-2px}.pfh-p{margin-left:auto;margin-right:auto;font-size:18px}.pfh-c,.pfh-k{justify-content:center}
+.pfh-v{height:460px;margin-top:10px}.pfh-v .ph{width:170px}.p-l{left:0;top:60px}.p-r{right:0;top:60px}
+.como{padding:20px 20px 60px}.como-in{grid-template-columns:minmax(0,1fr);gap:36px}.h2{font-size:36px;letter-spacing:-1px}
+.hoy{padding:20px}.hoy-in{grid-template-columns:minmax(0,1fr);padding:28px 22px;gap:24px}.hoy-l{grid-template-columns:minmax(0,1fr)}
+.ben{padding:50px 20px}.bg{grid-template-columns:minmax(0,1fr)}.bc-a,.bc-b,.bc-c,.bc-d{grid-column:auto}.bc-a{min-height:240px}.bc-big{font-size:72px}
+.bc-b,.bc-d{grid-template-columns:minmax(0,1fr)}.bc-b{min-height:0;padding-bottom:0}.bc-b .bc-im{margin:10px auto -150px}.bc-d .tk{margin-top:6px}
+.zz{padding:30px 20px}.zz-in{grid-template-columns:minmax(0,1fr);gap:30px}.duo{height:470px}.duo .ph{width:200px}
+.nec{padding:40px 20px 20px}.nec-in{grid-template-columns:minmax(0,1fr)}.nec-a,.nec-b{padding:26px 22px}
+.cta{margin:40px 20px 30px}.cta-in{padding:40px 24px}.cta h2{font-size:38px}}
+</style>
 </head>
 <body>
-<div class="orbs-background" aria-hidden="true"><span class="orbs-background__orb orbs-background__orb--indigo"></span><span class="orbs-background__orb orbs-background__orb--mint"></span><span class="orbs-background__orb orbs-background__orb--soft"></span></div>
-
-<header class="site-header" id="main-header">
-  <div class="site-header__inner">
-    <a class="brand" href="index.html" aria-label="MerkalyGo, ir al inicio">
-      <span class="brand__logo" aria-hidden="true"></span>
-      <span class="brand__text">MerkalyGo</span>
-    </a>
-    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
-      <span class="nav-toggle__bar"></span>
-      <span class="nav-toggle__bar"></span>
-      <span class="nav-toggle__bar"></span>
-    </button>
-    <nav class="nav" id="main-nav" aria-label="Principal">
-      <a class="nav__link" href="index.html">Inicio</a>
-      <a class="nav__link" href="servicios.html">Módulos</a>
-      <a class="nav__link" href="precios.html">Precios</a>
-      <a class="nav__link" href="nosotros.html">Nosotros</a>
-      <a class="nav__link" href="garantias.html">Garantías</a>
-      <a class="nav__link" href="entrar.html">Entrar</a>
-      <a class="button button--primary button--small nav__cta" href="contacto.html">Pedir presupuesto</a>
-    </nav>
-  </div>
-</header>
-
-<main class="content" id="main-content">
-
-<!-- INTRO -->
-<section class="section section--first" id="postfood-header">
-  <div class="section__header">
-    <img class="pf-logo" src="postfood-logo.png" alt="PostFood, sistema de comandas ágil" width="1080" height="320">
-    <span class="eyebrow">PostFood, de MerkalyGo</span>
-    <h1>Pedido, cobro y ticket en 4 toques</h1>
-    <p class="section__intro">La caja para puestos de comida en eventos, ferias, food trucks y cantinas. Funciona en un celular Android con una ticketera, sin internet y sin capacitación.</p>
-  </div>
-</section>
-
-<!-- DESCARGA -->
-<section class="section" id="descarga">
-  <div class="bento-grid">
-    <article class="card card--indigo glass col-12">
-      <div class="card__row">
-        <div>
-          <img class="pf-icon" src="postfood-icon.png" alt="" width="512" height="512">
-          <span class="eyebrow" style="color:rgba(20, 30, 60, 1)">App para Android</span>
-          <h2 class="card-title">Descargá PostFood</h2>
-          <p class="card__text">La app se descarga gratis y se habilita con un código de activación por celular. Escribinos para activarla.</p>
-          <p class="card__text pf-version" id="pf-version"></p>
-        </div>
-        <div class="pf-download">
-          <a class="button button--white" id="pf-download" href="#" aria-disabled="true">Disponible pronto</a>
-          <a class="button button--secondary" href="postfood-prueba/" target="_blank" rel="noopener">Probar la demo</a>
-          <a class="button button--secondary" href="contacto.html">Quiero activarla</a>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- PROBLEMA Y SOLUCIÓN -->
-<section class="section" id="como-funciona">
-  <div class="bento-grid">
-    <article class="card glass col-5">
-      <span class="icon-badge"><span class="icon icon-shield" aria-hidden="true"></span></span>
-      <h2 class="card-title">El problema</h2>
-      <ul class="service__list">
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Pedidos anotados en papel o a los gritos, que se pierden.</span></li>
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>El cliente no tiene comprobante y cada reclamo es una discusión.</span></li>
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Pedidos entregados dos veces o nunca.</span></li>
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Al final de la noche nadie sabe si la caja cierra.</span></li>
-      </ul>
-    </article>
-
-    <article class="card glass col-7">
-      <span class="icon-badge icon-badge--mint"><span class="icon icon-bolt" aria-hidden="true"></span></span>
-      <h2 class="card-title">Cómo funciona</h2>
-      <ol class="pf-steps">
-        <li><span>Tocás los productos: botones grandes de colores.</span></li>
-        <li><span>Tocás <strong>Cobrar</strong>.</span></li>
-        <li><span>Elegís <strong>Efectivo</strong> o <strong>Transferencia</strong>.</span></li>
-        <li><span>El ticket sale solo con número de orden, detalle, total, fecha y hora.</span></li>
-      </ol>
-      <p class="card__text">Cuando el cliente retira, el que entrega le marca el ticket. Ticket entero vale, ticket marcado ya se usó.</p>
-    </article>
-  </div>
-</section>
-
-<!-- FUNCIONES -->
-<section class="section" id="funciones">
-  <div class="bento-grid">
-    <article class="card glass col-4">
-      <span class="icon-badge"><span class="icon icon-clock" aria-hidden="true"></span></span>
-      <h2 class="card-title">Fila más rápida</h2>
-      <p class="card__text">Un pedido se carga en menos de 10 segundos, sin menús ni pasos de más.</p>
-    </article>
-    <article class="card glass col-4">
-      <span class="icon-badge icon-badge--mint"><span class="icon icon-data" aria-hidden="true"></span></span>
-      <h2 class="card-title">Cierre de caja</h2>
-      <p class="card__text">Arqueo a ciegas del efectivo, diferencia y resumen impreso con ventas por producto y por medio de pago.</p>
-    </article>
-    <article class="card glass col-4">
-      <span class="icon-badge"><span class="icon icon-mobile" aria-hidden="true"></span></span>
-      <h2 class="card-title">Funciona sin señal</h2>
-      <p class="card__text">Pensada para predios llenos donde la red se cae. Todo queda guardado en el celular.</p>
-    </article>
-  </div>
-</section>
-
-<!-- REQUISITOS E INSTALACIÓN -->
-<section class="section" id="instalacion">
-  <div class="bento-grid">
-    <article class="card glass col-5">
-      <span class="icon-badge icon-badge--mint"><span class="icon icon-mobile" aria-hidden="true"></span></span>
-      <h2 class="card-title">Qué necesitás</h2>
-      <ul class="service__list">
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Un celular Android.</span></li>
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Una ticketera térmica de 58 u 80 mm, por USB (con adaptador OTG a USB-C) o por Bluetooth.</span></li>
-        <li><span class="icon icon-check" aria-hidden="true"></span><span>Rollos de papel térmico. No usa tinta.</span></li>
-      </ul>
-      <div class="service__tech">
-        <span class="tech-tag">ESC/POS</span>
-        <span class="tech-tag">USB</span>
-        <span class="tech-tag">Bluetooth</span>
-        <span class="tech-tag">58 / 80 mm</span>
-      </div>
-    </article>
-
-    <article class="card glass col-7">
-      <span class="icon-badge"><span class="icon icon-lock" aria-hidden="true"></span></span>
-      <h2 class="card-title">Cómo instalarla</h2>
-      <ol class="pf-steps">
-        <li><span>Descargá el archivo desde el botón de esta página, en el celular.</span></li>
-        <li><span>Abrilo. Si Android pregunta, permití <strong>instalar apps desconocidas</strong> para tu navegador.</span></li>
-        <li><span>Si aparece el aviso de Play Protect, elegí <strong>Instalar de todas formas</strong>. Es normal en apps que no están en la tienda.</span></li>
-        <li><span>Abrí PostFood, pasanos el <strong>código de equipo</strong> que aparece y te enviamos el código de activación.</span></li>
-      </ol>
-    </article>
-  </div>
-</section>
-
-<p class="card__text" style="text-align:center">PostFood no es un facturador: el ticket no es válido como factura.</p>
-
-<!-- CTA FINAL -->
-<section class="final-cta card--indigo glass" id="final-cta">
-  <div class="final-cta__text"><h2>¿Tenés un puesto?</h2><p class="card__text">Te mostramos PostFood funcionando con una ticketera, sin compromiso.</p></div>
-  <a class="button button--white" href="contacto.html">Pedir demo gratuito</a>
-</section>
-
-</main>
-
-<footer class="site-footer" id="page-footer"></footer>
-
-<script>
-  // Pide a Supabase la última versión publicada desde PostFood Admin.
-  // Es el mismo archivo que descarga el botón "Actualizar" dentro de la app.
-  fetch('https://wmhfdfvrrtnuamoglmpi.supabase.co/functions/v1/postfood-status')
-    .then(r => r.json())
-    .then(({ latest }) => {
-      if (!latest) return;
-      const a = document.getElementById('pf-download');
-      a.href = latest.url;
-      a.removeAttribute('aria-disabled');
-      a.setAttribute('download', 'PostFood.apk');
-      a.textContent = 'Descargar APK';
-      document.getElementById('pf-version').textContent = 'Versión ' + latest.versionName;
-    })
-    .catch(() => { /* sin conexión: el botón queda en "Disponible pronto" */ });
-</script>
-<script src="footer.js"></script>
-<script src="script.js"></script>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<main id="contenido"><section class="pfh"><div class="pfh-g"></div><div class="cut cut1"></div><div class="cut cut2"></div><div class="cut cut3"></div>
+<header class="pfh-hd"><div class="lgm"><a class="lgm-logo" href="index.html"><span class="lgm-pf"><img src="img/pf-icon.webp" alt="" width="28" height="28"></span>PostFood</a><button type="button" class="lgm-t" aria-expanded="false" aria-controls="lgm-p" aria-label="Abrir secciones del sitio"><span class="lgm-dot"></span>Explorar<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><nav id="lgm-p" class="lgm-p" aria-label="Secciones" hidden><a href="servicios.html">Módulos<small>Todo lo que hace el sistema</small></a><a href="postfood.html">PostFood<small>Pedidos y comandas</small></a><a href="precios.html">Precios<small>Planes y prueba gratis</small></a><a href="nosotros.html">Nosotros<small>Quiénes lo hacemos</small></a><a href="garantias.html">Garantías<small>Qué te respaldamos</small></a><a href="contacto.html">Contacto<small>Escribinos</small></a></nav></div><div style="display:flex;align-items:center;gap:10px"><a class="btn hd-free" href="registro.html">Probalo gratis</a><a class="btn hd-in" href="entrar.html">Entrar</a></div></header>
+<div class="pfh-in"><div class="pfh-t"><div class="pfh-b"><span class="pfh-ic"><img src="img/pf-icon.webp" alt="" width="40" height="40"></span><span>PostFood · para puestos de comida</span></div>
+<h1 class="pfh-h1">Pedido, cobro y ticket en <span class="hl">4&nbsp;toques.</span></h1>
+<p class="pfh-p">La caja para ferias, eventos, food trucks y cantinas. Un celular Android con una ticketera, sin internet y sin capacitación.</p>
+<div class="pfh-c"><a class="btn cb cb1" href="https://wa.me/5493534218870">Quiero activarla<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h13M12 5.5L17.5 11 12 16.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn cb cb2" href="#como">Ver cómo funciona</a></div>
+<ul class="pfh-k"><li>Carga en menos de 10 s</li><li>Sin señal, sigue andando</li></ul></div>
+<div class="pfh-v"><div class="ph p-l"><div class="ph-s"><img src="img/pf-cobrar.webp" alt="PostFood: elegir efectivo o transferencia" width="520" height="1125"></div></div><div class="ph p-r"><div class="ph-s"><img src="img/pf-ticket.webp" alt="PostFood: ticket con número de orden" width="520" height="1125"></div></div><div class="ph p-c"><div class="ph-s"><img src="img/pf-vender.webp" alt="PostFood: pantalla de venta con botones de colores" width="520" height="1125"></div></div></div></div><div class="pfh-fade"></div></section><section class="como" id="como"><div class="como-in"><div class="como-t"><span class="kk">Cómo funciona</span><h2 class="h2">Cuatro toques y listo.</h2><p class="sub">Sin menús, sin mesas, sin cuentas. Lo que hace falta en la fila.</p><ol class="sts"><li class="st on" data-i="0" data-img="pf-vender"><button type="button" class="st-b"><span class="st-n">1</span><span class="st-t"><b>Tocás los productos</b><span>Botones grandes de colores.</span></span></button></li><li class="st" data-i="1" data-img="pf-vender"><button type="button" class="st-b"><span class="st-n">2</span><span class="st-t"><b>Tocás Cobrar</b><span>Un solo botón, sin menús.</span></span></button></li><li class="st" data-i="2" data-img="pf-cobrar"><button type="button" class="st-b"><span class="st-n">3</span><span class="st-t"><b>Elegís el pago</b><span>Efectivo o transferencia.</span></span></button></li><li class="st" data-i="3" data-img="pf-ticket"><button type="button" class="st-b"><span class="st-n">4</span><span class="st-t"><b>Sale el ticket</b><span>Con número de orden, detalle, total, fecha y hora.</span></span></button></li></ol></div>
+<div class="como-v"><div class="ph ph-big"><div class="ph-s"><img class="sw sw0" src="img/pf-vender.webp" alt="" width="520" height="1125"><img class="sw sw1" src="img/pf-cobrar.webp" alt="" width="520" height="1125"><img class="sw sw2" src="img/pf-ticket.webp" alt="" width="520" height="1125"></div></div><div class="como-glow"></div></div></div></section><section class="hoy"><div class="hoy-in"><div class="hoy-t"><span class="kk kk-r">El problema</span><h2 class="h2">Lo que pasa hoy en un puesto.</h2></div><ul class="hoy-l"><li class="hoy-i"><svg class="x" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FFE3DC"/><path d="M8 8l8 8M16 8l-8 8" stroke="#C0391B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Pedidos anotados en papel o a los gritos, que se pierden.</span></li><li class="hoy-i"><svg class="x" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FFE3DC"/><path d="M8 8l8 8M16 8l-8 8" stroke="#C0391B" stroke-width="2.4" stroke-linecap="round"/></svg><span>El cliente no tiene comprobante y cada reclamo es una discusión.</span></li><li class="hoy-i"><svg class="x" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FFE3DC"/><path d="M8 8l8 8M16 8l-8 8" stroke="#C0391B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Pedidos entregados dos veces o nunca.</span></li><li class="hoy-i"><svg class="x" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FFE3DC"/><path d="M8 8l8 8M16 8l-8 8" stroke="#C0391B" stroke-width="2.4" stroke-linecap="round"/></svg><span>Al final de la noche nadie sabe si la caja cierra.</span></li></ul></div></section><section class="ben"><div class="ben-in"><div class="ben-h"><span class="kk">Lo que cambia</span><h2 class="h2">Con PostFood, cada pedido queda claro.</h2></div>
+<div class="bg">
+<div class="bc bc-a"><div class="bc-big">&lt;10 s</div><h3>Fila más rápida</h3><p>Un pedido se carga en menos de 10 segundos, sin menús ni pasos de más.</p></div>
+<div class="bc bc-b"><div class="bc-tx"><h3>Cierre de caja</h3><p>Arqueo a ciegas del efectivo, diferencia y resumen impreso con ventas por producto y por medio de pago.</p></div><div class="bc-im"><div class="ph "><div class="ph-s"><img src="img/pf-arqueo.webp" alt="PostFood: arqueo a ciegas del efectivo" width="520" height="1125"></div></div></div></div>
+<div class="bc bc-c"><div class="bc-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0D2418" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16.2a5 5 0 0 1 7 0"/><path d="M12 20h.01"/><path d="M3 3l18 18"/></svg></div><h3>Funciona sin señal</h3><p>Pensada para predios llenos donde la red se cae. Todo queda guardado en el celular.</p></div>
+<div class="bc bc-d"><div class="bc-tx"><h3>Ticket que se marca</h3><p>Cuando el cliente retira, el que entrega marca el ticket. Ticket entero vale, ticket marcado ya se usó.</p></div><img class="tk" src="img/pf-ticket-solo.webp" alt="Ticket de PostFood con número de orden y detalle" width="744" height="990" loading="lazy"></div>
+</div></div></section><section class="zz"><div class="zz-in"><div class="zz-t"><span class="kk">Tu puesto</span><h2 class="h2">Listo en 5 minutos, con tu marca.</h2><p class="sub">Cargás los productos con nombre, precio y color, y empezás a vender.</p><ul class="mls"><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Botones de colores para reconocer cada producto de un vistazo</span></li><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Logo de tu puesto arriba del ticket y un texto al pie</span></li><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Resumen de la noche impreso: pedidos, anulados y unidades por producto</span></li></ul></div>
+<div class="zz-v"><div class="duo"><div class="ph d1"><div class="ph-s"><img src="img/pf-productos.webp" alt="PostFood: lista de productos con colores" width="520" height="1125"></div></div><div class="ph d2"><div class="ph-s"><img src="img/pf-config.webp" alt="PostFood: nombre del puesto, logo y pie del ticket" width="520" height="1125"></div></div></div></div></div></section><section class="nec"><div class="nec-in"><div class="nec-a"><span class="kk">Qué necesitás</span><h2 class="h2">Casi nada.</h2><ul class="mls"><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Un celular Android</span></li><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Una ticketera térmica de 58 u 80 mm, por USB (con adaptador OTG a USB-C) o por Bluetooth</span></li><li class="mli"><svg class="k" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#D7EEDC"/><path d="M6.2 11.4l3.3 3.3 6.3-6.8" fill="none" stroke="#0A7A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rollos de papel térmico, no usa tinta</span></li></ul><div class="tags"><span>ESC/POS</span><span>USB</span><span>Bluetooth</span><span>58 / 80 mm</span></div></div>
+<div class="nec-b"><span class="kk">Cómo instalarla</span><ol class="ins"><li><b>1</b><span>Descargá el archivo desde esta página, en el celular. <em>Disponible pronto.</em></span></li><li><b>2</b><span>Abrilo. Si Android pregunta, permití instalar apps desconocidas para tu navegador.</span></li><li><b>3</b><span>Si aparece el aviso de Play Protect, elegí «Instalar de todas formas». Es normal en apps que no están en la tienda.</span></li><li><b>4</b><span>Abrí PostFood, pasanos el código de equipo que aparece y te enviamos el código de activación.</span></li></ol></div></div><p class="nofac"><b>PostFood no es un facturador:</b> el ticket no es válido como factura.</p></section><section class="cta"><div class="cta-g"></div><div class="cta-in"><h2>¿Tenés un puesto?</h2><p>Te mostramos PostFood funcionando con una ticketera, sin compromiso.</p><div class="cta-b"><a class="btn cb cb1" href="https://wa.me/5493534218870">Pedir demo gratuito<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h13M12 5.5L17.5 11 12 16.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn cb cb2" href="https://wa.me/5493534218870">Quiero activarla</a></div></div></section>
+<section class="otro"><p>¿Tenés un almacén o kiosco? <a href="servicios.html">Mirá los módulos de MerkalyGo<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 11h13M12 5.5L17.5 11 12 16.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></section></main>
+<footer class="sf"><style>footer.sf{background:#0D2418;color:#D4DED6;font-size:16px;position:relative;border-top:1px solid rgba(197,242,58,.18)}
+footer.sf .sf-in{max-width:1200px;margin:0 auto;padding:64px 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px}
+@media(min-width:900px){footer.sf .sf-in{grid-template-columns:1.5fr 1.2fr 1.3fr}}
+footer.sf a{display:flex;align-items:center;gap:10px;color:#F6F8F2;padding:7px 0;min-height:44px;transition:color .2s ease,transform .2s ease}
+footer.sf a:hover{color:#C5F23A;transform:translateX(4px)}
+footer.sf .sf-t{font-weight:700;color:#C5F23A;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+footer.sf .sf-btn{display:inline-flex;width:auto;background:#C5F23A;color:#0D2418;font-weight:700;padding:12px 22px;border-radius:12px;box-shadow:0 10px 20px -8px rgba(197,242,58,.5),0 3px 0 #98BE1C;min-height:0;margin-top:6px}
+footer.sf .sf-btn:hover{color:#0D2418;background:#D6FF4A;transform:translateY(-3px)}
+footer.sf .sf-bar{max-width:1200px;margin:0 auto;padding:20px 32px 32px;border-top:1px solid rgba(246,248,242,.12);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:14px;color:#AEBDB3}
+footer.sf .sf-bar a{display:inline;padding:0;min-height:0;color:#F6F8F2;text-decoration:underline;text-underline-offset:3px}
+footer.sf .sf-bar a:hover{transform:none}
+footer.sf a:focus-visible{outline:3px solid #C5F23A;outline-offset:3px;border-radius:6px}</style><div class="sf-in">
+<div><a href="index.html" aria-label="MerkalyGo, ir al inicio" style="display:inline-flex;gap:10px;padding:0;min-height:44px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:26px;color:#FFFFFF"><svg class="mkl" width="128" height="64" viewBox="10 55 180 90" role="img" aria-label="MerkalyGo"><defs><linearGradient id="mkft" x1="20" y1="0" x2="130" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3C7A56"/><stop offset=".55" stop-color="#5E9A55"/><stop offset="1" stop-color="#B9DA6A"/></linearGradient><linearGradient id="goft" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5F23A"/><stop offset=".45" stop-color="#6FAE4E"/><stop offset="1" stop-color="#2C6446"/></linearGradient></defs><g fill="none" stroke="url(#mkft)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 132V67l32 41 32-41v65"/><path d="M93 67v65M127 66l-31 40M103 99l28 34"/></g><circle cx="157" cy="98" r="27" fill="url(#goft)"/><g fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M150 90.5A8.8 8.8 0 1 0 153.4 104V98h-5.6"/><circle cx="165" cy="100.5" r="5.6"/></g></svg></a>
+<p style="margin:10px 0 18px;max-width:340px;font-size:18px;line-height:1.45;color:#F6F8F2;font-family:'Bricolage Grotesque',sans-serif;font-weight:700">Vendé rápido. Cerrá tranquilo.</p>
+<p style="margin:0 0 14px;max-width:340px;color:#AEBDB3;font-size:15px">Caja, stock y app del dueño para almacenes y kioscos.</p>
+<a class="sf-btn" href="registro.html">Probalo gratis 15 días</a></div>
+<nav aria-label="Sitio"><div class="sf-t">Sitio</div><div style="display:grid;grid-template-columns:1fr 1fr;column-gap:16px"><a href="index.html">Inicio</a><a href="servicios.html">Módulos</a><a href="postfood.html">PostFood</a><a href="precios.html">Precios</a><a href="nosotros.html">Nosotros</a><a href="garantias.html">Garantías</a><a href="contacto.html">Contacto</a></div></nav>
+<div><div class="sf-t">Escribinos</div><a href="mailto:hola@merkalygo.com.ar"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="3.5" width="15" height="11" rx="2.5" fill="none" stroke="#C5F23A" stroke-width="1.6"/><path d="M2.5 5l6.5 5 6.5-5" fill="none" stroke="#C5F23A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>hola@merkalygo.com.ar</a><a href="https://wa.me/5493534218870" rel="noopener"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.8a7.2 7.2 0 0 0-6.2 10.8L1.8 16.2l3.7-1A7.2 7.2 0 1 0 9 1.8z" fill="none" stroke="#C5F23A" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.6 6.2c.3 2.4 2.4 4.4 5 5.1l.9-1.1-1.6-.8-.7.5c-.9-.4-1.6-1.1-2-2l.6-.7-.7-1.6z" fill="#C5F23A"/></svg>WhatsApp +54 9 3534 21-8870</a><span style="display:flex;align-items:center;gap:10px;padding:7px 0;min-height:44px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16.2s5.4-4.7 5.4-8.8a5.4 5.4 0 1 0-10.8 0c0 4.1 5.4 8.8 5.4 8.8z" fill="none" stroke="#C5F23A" stroke-width="1.6" stroke-linejoin="round"/><circle cx="9" cy="7.4" r="1.9" fill="#C5F23A"/></svg>Villa María, Córdoba, Argentina</span></div>
+</div>
+<div class="sf-bar"><span>© 2026 MerkalyGo. Todos los derechos reservados.</span><span>Un producto de <a href="https://faropixel.com.ar" target="_blank" rel="noopener">FaroPixel</a></span></div></footer>
+<script>(function(){var H=document.documentElement;try{if(localStorage.getItem('mgo-anim-off')==='1')H.classList.add('hs-off')}catch(e){}
+function off(){return H.classList.contains('hs-off')}
+var lg=document.querySelector('.lgm'),tb=lg&&lg.querySelector('.lgm-t'),pn=lg&&lg.querySelector('.lgm-p'),oat=0,ct;
+function open(){if(!pn||!pn.hidden)return;oat=Date.now();pn.hidden=false;tb.setAttribute('aria-expanded','true');if(pn.animate){pn.animate([{opacity:0,transform:'translateY(-10px) scale(.97)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'});[].slice.call(pn.children).forEach(function(a,i){a.animate([{opacity:0,transform:'translateX(-14px)'},{opacity:1,transform:'none'}],{duration:260,delay:60+i*55,easing:'ease-out',fill:'backwards'})})}}
+function close(){if(!pn||pn.hidden)return;pn.hidden=true;tb.setAttribute('aria-expanded','false')}
+if(lg){tb.addEventListener('click',function(){if(pn.hidden)open();else if(Date.now()-oat>600)close()});lg.addEventListener('mouseenter',function(){if(window.matchMedia('(hover:hover)').matches){clearTimeout(ct);open()}});lg.addEventListener('mouseleave',function(){ct=setTimeout(close,250)});document.addEventListener('click',function(e){if(!lg.contains(e.target))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+document.querySelectorAll('.lgm-dot').forEach(function(el){if(!el.animate)return;var a=el.animate([{transform:'scale(1)',opacity:1},{transform:'scale(1.9)',opacity:.35}],{duration:1100,direction:'alternate',iterations:Infinity,easing:'ease-in-out'});setInterval(function(){off()?a.pause():a.play()},500)});
+/* pasos */
+var sts=[].slice.call(document.querySelectorAll('.st')),sws=[].slice.call(document.querySelectorAll('.sw')),cur=0,tm;
+var map={'pf-vender':0,'pf-cobrar':1,'pf-ticket':2};
+function sel(i){cur=i;sts.forEach(function(s,k){s.classList.toggle('on',k===i)});var w=map[sts[i].getAttribute('data-img')];sws.forEach(function(s,k){s.classList.toggle('show',k===w)})}
+sel(0);
+sts.forEach(function(s,i){s.querySelector('button').addEventListener('click',function(){sel(i);clearInterval(tm);if(!off())tm=setInterval(function(){sel((cur+1)%sts.length)},3200)})});
+if(!off()){tm=setInterval(function(){sel((cur+1)%sts.length)},3200)}
+setInterval(function(){if(off())clearInterval(tm)},1000);
+if(!document.body.animate||off())return;
+var E='cubic-bezier(.2,.8,.2,1)';
+function pre(sel,fn){[].forEach.call(document.querySelectorAll(sel),fn)}
+pre('.como-t>*,.como-v,.hoy-t,.hoy-i,.ben-h,.bc,.zz-t>*,.mli,.zz-v,.nec-a,.nec-b,.cta-in>*,.pfh-t>*',function(e){e.style.opacity=0});
+function go(e,dx,dy,d,dur){if(!e)return;var a=e.animate([{opacity:0,transform:'translate('+dx+'px,'+dy+'px)'},{opacity:1,transform:'none'}],{duration:dur||650,delay:d,easing:E,fill:'both'});a.onfinish=function(){e.style.opacity='';a.cancel()}}
+/* hero entra al cargar */
+[].forEach.call(document.querySelectorAll('.pfh-t>*'),function(e,i){go(e,0,26,80+i*110,700)});
+[['.p-l',-60,40,300],['.p-r',60,40,420],['.p-c',0,60,180]].forEach(function(p){var e=document.querySelector('.pfh-v '+p[0]);if(!e)return;var tr=getComputedStyle(e).transform;var a=e.animate([{opacity:0,transform:(tr==='none'?'':tr)+' translate('+p[1]+'px,'+p[2]+'px)'},{opacity:1,transform:(tr==='none'?'none':tr)}],{duration:900,delay:p[3],easing:E,fill:'backwards'})});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);var s=en.target;
+ if(s.matches('.como')){[].forEach.call(s.querySelectorAll('.como-t>*'),function(c,i){go(c,0,22,i*90)});go(s.querySelector('.como-v'),60,0,200,900)}
+ else if(s.matches('.hoy')){go(s.querySelector('.hoy-t'),0,20,0);[].forEach.call(s.querySelectorAll('.hoy-i'),function(c,i){go(c,0,26,150+i*120)})}
+ else if(s.matches('.ben')){go(s.querySelector('.ben-h'),0,20,0);[].forEach.call(s.querySelectorAll('.bc'),function(c,i){go(c,0,40,120+i*130,700)})}
+ else if(s.matches('.zz')){[].forEach.call(s.querySelectorAll('.zz-t>*'),function(c,i){go(c,0,22,i*90)});[].forEach.call(s.querySelectorAll('.mli'),function(l,i){go(l,-16,0,300+i*120,500)});go(s.querySelector('.zz-v'),60,0,150,900)}
+ else if(s.matches('.nec')){go(s.querySelector('.nec-a'),0,30,0);go(s.querySelector('.nec-b'),0,30,150)}
+ else if(s.matches('.cta')){[].forEach.call(s.querySelectorAll('.cta-in>*'),function(c,i){go(c,0,24,i*120)})}
+})},{threshold:.15});
+pre('.como,.hoy,.ben,.zz,.nec,.cta',function(s){io.observe(s)});
+})();</script>
 </body>
 </html>

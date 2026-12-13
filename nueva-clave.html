@@ -1,50 +1,29 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
-  <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#2d7a4b">
-  <title>Nueva contraseña · MerkalyGo</title>
-  <link rel="icon" href="cuenta/icon.png">
-  <link rel="stylesheet" href="cuenta/cuenta.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://wmhfdfvrrtnuamoglmpi.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0A7A3D">
+<title>Nueva contraseña · MerkalyGo</title>
+<link rel="icon" href="cuenta/icon.png">
+<link rel="stylesheet" href="cuenta/nueva-clave.css">
 </head>
 <body class="mg-hide">
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="index.html"><img src="cuenta/icon.png" alt=""><span>Merkaly<b>Go</b></span></a>
-    <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="precios.html">Precios</a><a href="entrar.html">Entrar</a><a href="registro.html" class="btn btn-sm">Probalo gratis</a></nav>
-  </div>
-</header>
-<main class="form-page">
-  <div class="card form-card">
-    <img class="form-logo" src="cuenta/logo.svg" alt="MerkalyGo">
-    <h1 id="n-wait">Un momento…</h1>
-    <div id="n-bad" hidden>
-      <h1>El enlace no sirve</h1>
-      <p class="lead">Venció o ya se usó. Pedí uno nuevo.</p>
-      <p class="alt"><a href="recuperar.html">Pedir otro enlace</a></p>
-    </div>
-    <form id="n-form" novalidate hidden>
-      <h1>Elegí una contraseña nueva</h1>
-      <label for="n-pw">Contraseña nueva</label>
-      <input id="n-pw" type="password" autocomplete="new-password" maxlength="72" required>
-      <label class="check"><input id="n-show" type="checkbox"> Mostrar contraseña</label>
-      <label for="n-pw2">Repetila</label>
-      <input id="n-pw2" type="password" autocomplete="new-password" maxlength="72" required>
-      <p id="n-msg" role="alert" hidden></p>
-      <button id="n-btn" class="btn" type="submit">Guardar</button>
-    </form>
-    <div id="n-done" hidden>
-      <h1>Listo</h1>
-      <p class="lead">Cambiaste la contraseña.</p>
-      <p class="alt"><a class="btn" href="cuenta.html">Ir a mi cuenta</a></p>
-    </div>
-  </div>
-</main>
-<footer class="foot"><div class="wrap">MerkalyGo · Vendé rápido. Cerrá tranquilo.</div></footer>
+<main class="nk"><a class="lg" href="index.html" aria-label="MerkalyGo"><svg class="mkl" width="112" height="56" viewBox="10 55 180 90" role="img" aria-label="MerkalyGo"><defs><linearGradient id="mknk" x1="20" y1="0" x2="130" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3C7A56"/><stop offset=".55" stop-color="#5E9A55"/><stop offset="1" stop-color="#B9DA6A"/></linearGradient><linearGradient id="gonk" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5F23A"/><stop offset=".45" stop-color="#6FAE4E"/><stop offset="1" stop-color="#2C6446"/></linearGradient></defs><g fill="none" stroke="url(#mknk)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 132V67l32 41 32-41v65"/><path d="M93 67v65M127 66l-31 40M103 99l28 34"/></g><circle cx="157" cy="98" r="27" fill="url(#gonk)"/><g fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"><path d="M150 90.5A8.8 8.8 0 1 0 153.4 104V98h-5.6"/><circle cx="165" cy="100.5" r="5.6"/></g></svg></a>
+<div class="card">
+<div id="n-wait" class="st"><span class="ic g big2 pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><h1>Un momento…</h1><p class="lead">Verificando tu enlace</p></div>
+<div id="n-bad" hidden><span class="ic r big2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg></span><h1>El enlace no sirve</h1><p class="lead">Venció o ya se usó. Los enlaces duran 1 hora y sirven una sola vez.</p><p class="alt"><a class="btn" href="entrar.html#recuperar">Pedir otro enlace</a></p><p class="alt sm"><a href="entrar.html">Volver a entrar</a></p></div>
+<form id="n-form" novalidate hidden><span class="ic g big2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span><h1>Elegí una contraseña nueva</h1><p class="lead">Mínimo 10 caracteres. Una frase es más segura.</p>
+<label for="n-pw">Contraseña nueva</label><input id="n-pw" type="password" autocomplete="new-password" maxlength="72" required>
+<label class="check"><input id="n-show" type="checkbox"> Mostrar contraseña</label>
+<label for="n-pw2">Repetila</label><input id="n-pw2" type="password" autocomplete="new-password" maxlength="72" required>
+<p id="n-msg" role="alert" hidden></p><button id="n-btn" class="btn" type="submit">Guardar</button></form>
+<div id="n-done" hidden class="st"><span class="ic g big2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="dr" d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h1>Contraseña actualizada</h1><p class="lead">Ya podés usar la nueva para entrar.</p><p class="alt"><a class="btn" href="cuenta.html">Ir a mi cuenta</a></p></div>
+</div></main>
 <script type="module" src="cuenta/js/nueva-clave.js"></script>
+<script src="cuenta/js/nueva-clave-ui.js" defer></script>
 </body>
 </html>

@@ -29,9 +29,10 @@
 
       '<div class="site-footer__column">' +
         '<p class="site-footer__title">Escribinos</p>' +
-        '<span>hola@merkalygo.com</span>' +
+        '<a href="mailto:hola@merkalygo.com.ar">hola@merkalygo.com.ar</a>' +
+        '<a href="https://wa.me/5493534218870" rel="noopener">WhatsApp +54 9 3534 21-8870</a>' +
         '<span>Villa María, Córdoba, Argentina</span>' +
-        '<span>Lunes a Domingo, 8 AM a 12 PM</span>' +
+        '<span>Lunes a sábado, 8:00 a 22:00 h</span>' +
       '</div>' +
 
       '<p class="site-footer__legal">© ' + anios + ' MerkalyGo. Todos los derechos reservados.</p>' +
